@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.miscidw.mimusica",
+    "sha256_cert_fingerprints": ["50:B3:EC:C1:AB:07:7C:3D:C2:42:01:88:20:FA:F8:0D:BE:1A:BC:C3:46:CF:23:15:2C:DF:3F:B1:B4:AE:0E:86"]
+  }
+}]
